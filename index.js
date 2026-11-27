@@ -32,4 +32,5 @@ app.get("/api/users", (req, res) => {
 app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);
     console.log("Git Practical Started");
+    console.log("Feature Branch Working");
 });
